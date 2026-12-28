@@ -16,7 +16,7 @@ export function createApp(overrideDb?: Database) {
   const app = new Hono<AppEnv>();
 
   app.use('*', async (c, next) => {
-    const allowedOrigin = c.env?.FRONTEND_URL || 'http://localhost:5173';
+    const allowedOrigin = (c.env?.FRONTEND_URL || 'http://localhost:5173').replace(/\/+$/, '');
     const corsMiddleware = cors({
       origin: (origin) => {
         if (!origin) return allowedOrigin;

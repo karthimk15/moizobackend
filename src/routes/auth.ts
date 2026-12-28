@@ -117,7 +117,12 @@ authRoutes.post('/admin/request-otp', async (c) => {
     attemptCount: 0,
   });
 
-  await sendOtpEmail(c.env, email, otp);
+  try {
+    await sendOtpEmail(c.env, email, otp);
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : 'Failed to send OTP email';
+    return c.json({ error: msg }, 502);
+  }
 
   return c.json({
     message: 'A 6-digit verification code has been sent to the registered admin email.',
