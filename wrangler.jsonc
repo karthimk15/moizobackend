@@ -6,6 +6,8 @@
   "compatibility_date": "2025-03-01",
   "compatibility_flags": ["nodejs_compat"],
   "vars": {
-    "ADMIN_EMAIL": "karthikeyanmksk@gmail.com,rramprince15@gmail.com,karthikeyanmkmksk@gmail.com"
+    "ADMIN_EMAIL": "karthikeyanmksk@gmail.com,rramprince15@gmail.com,karthikeyanmkmksk@gmail.com",
+    "FRONTEND_URL": "https://moizofrontend.pages.dev",
+    "EMAIL_FROM": "Moizo <onboarding@resend.dev>"
   }
 }

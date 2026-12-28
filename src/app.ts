@@ -21,6 +21,9 @@ export function createApp(overrideDb?: Database) {
       origin: (origin) => {
         if (!origin) return allowedOrigin;
         if (origin === allowedOrigin) return origin;
+        if (origin === 'https://moizofrontend.pages.dev' || origin.endsWith('.moizofrontend.pages.dev')) {
+          return origin;
+        }
         if (origin.startsWith('http://localhost:') || origin.startsWith('http://127.0.0.1:')) {
           return origin;
         }
