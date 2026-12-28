@@ -2,6 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "moi-management-api",
   "main": "src/index.ts",
+  "keep_vars": true,
   "compatibility_date": "2025-03-01",
   "compatibility_flags": ["nodejs_compat"],
   "vars": {
